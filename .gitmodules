@@ -122,3 +122,7 @@
 	path = keyple-plugin-storagecard-java-api
 	url = https://github.com/eclipse-keyple/keyple-plugin-storagecard-java-api.git
 	branch = doc
+[submodule "keyple-card-calypso-crypto-legacysam-cpp-lib"]
+	path = keyple-card-calypso-crypto-legacysam-cpp-lib
+	url = https://github.com/eclipse-keyple/keyple-card-calypso-crypto-legacysam-cpp-lib.git
+	branch = doc
